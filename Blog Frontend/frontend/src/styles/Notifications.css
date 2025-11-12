@@ -1,0 +1,60 @@
+/* === Page Container === */
+.notifications-container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+}
+
+.notifications-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* === Notification Card === */
+.notification-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  padding: 16px 20px;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* === Message Text === */
+.notification-message {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* === Small Visual Accent (optional dot) === */
+.notification-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #007bff;
+  flex-shrink: 0;
+}
+
+/* === Empty State === */
+.no-notifs {
+  text-align: center;
+  color: #777;
+  font-size: 1rem;
+  margin-top: 40px;
+}

@@ -1,0 +1,160 @@
+/* === General Page === */
+.post-detail-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+  margin-top: 50px;
+}
+
+/* === Post Card === */
+.post-detail-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  padding: 30px 40px;
+  margin-bottom: 40px;
+  transition: box-shadow 0.2s ease;
+}
+
+.post-detail-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.post-title {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.post-content {
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  white-space: pre-line;
+  margin-bottom: 25px;
+}
+
+/* === Post Actions === */
+.post-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.like-btn {
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.like-btn:hover {
+  background-color: #ffebee;
+}
+
+.like-btn.liked {
+  background-color: #ffdde1;
+  color: #d81b60;
+}
+
+/* === Comments Section === */
+.comments-section {
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  padding: 25px 30px;
+}
+
+.comments-section h2 {
+  font-size: 1.5rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* === Comment List === */
+.comments-list {
+  margin-bottom: 20px;
+}
+
+.comment {
+  background-color: #f9fafc;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-left: 4px solid #007bff1a;
+}
+
+.comment-author {
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 4px;
+}
+
+.comment-content {
+  color: #444;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.no-comments {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* === Comment Form === */
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment-form textarea {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 80px;
+  background-color: #fefefe;
+  transition: border-color 0.2s ease;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.comment-form button {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+.comment-form button:hover {
+  background-color: #0056b3;
+}

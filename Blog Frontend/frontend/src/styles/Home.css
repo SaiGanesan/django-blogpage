@@ -1,0 +1,118 @@
+/* === GENERAL PAGE STYLING === */
+.home-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+.home-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #1f1f1f;
+  letter-spacing: 0.5px;
+}
+
+/* === LOADING / EMPTY STATES === */
+.loading,
+.no-posts {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+  margin-top: 60px;
+}
+
+/* === POSTS GRID === */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* === INDIVIDUAL POST CARD === */
+.post-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* === POST TITLE === */
+.post-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* === META INFO (Author + Reading Time) === */
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* === POST SNIPPET === */
+.post-snippet {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* === FOOTER (Views, Likes, Read More) === */
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* === READ MORE LINK === */
+.read-more {
+  background: #007bff;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.read-more:hover {
+  background: #0056b3;
+}
+
+/* === RESPONSIVE TWEAKS === */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .post-card {
+    padding: 18px;
+  }
+
+  .post-title {
+    font-size: 1.3rem;
+  }
+}
